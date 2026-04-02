@@ -220,6 +220,12 @@
       "transcript": "/7a/d49b754e80/5/full.jsonl",
       "content_hash": "/7a/d49b754e80/5/content_hash.txt",
       "prompt": "/7a/d49b754e80/5/prompt.txt"
+    },
+    {
+      "metadata": "/7a/d49b754e80/6/metadata.json",
+      "transcript": "/7a/d49b754e80/6/full.jsonl",
+      "content_hash": "/7a/d49b754e80/6/content_hash.txt",
+      "prompt": ""
     }
   ],
   "token_usage": {
