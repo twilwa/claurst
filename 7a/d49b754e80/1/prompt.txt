@@ -1,0 +1,1 @@
+review @ultraplan.md , research the codebase with subagents, then create an openspec change proposal for an implementation of the ultraplan functionality as part of the core build process as opposed to behind a feature flag

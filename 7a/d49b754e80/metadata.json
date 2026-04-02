@@ -3,7 +3,7 @@
   "checkpoint_id": "7ad49b754e80",
   "strategy": "manual-commit",
   "branch": "public/with-specs",
-  "checkpoints_count": 0,
+  "checkpoints_count": 1,
   "files_touched": [
     ".beads/.gitignore",
     ".beads/config.yaml",
@@ -190,6 +190,12 @@
       "transcript": "/7a/d49b754e80/0/full.jsonl",
       "content_hash": "/7a/d49b754e80/0/content_hash.txt",
       "prompt": ""
+    },
+    {
+      "metadata": "/7a/d49b754e80/1/metadata.json",
+      "transcript": "/7a/d49b754e80/1/full.jsonl",
+      "content_hash": "/7a/d49b754e80/1/content_hash.txt",
+      "prompt": "/7a/d49b754e80/1/prompt.txt"
     }
   ],
   "token_usage": {
