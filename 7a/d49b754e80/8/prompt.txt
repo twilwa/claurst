@@ -1,0 +1,25 @@
+use multiple parallel research droids to research the
+    state of the ultraplan functionality in the
+   codebase. currently i beleive it's spec-only and
+   hasn't been implemented, let's see if we can
+   implement a local version and structure it as using
+   4.6 opus extra high with maximum thinking tokens as
+   best we can. we'll use the openspec workflow, so
+   start with the research droids then create a
+   corresponding spec for the implementation if some types of research droids fail, try swapping to other droids with specific instructions, we've been having some issues with model configuration
+
+---
+
+give it another try, just had to swap worker model out due to quota
+
+---
+
+try again, model ran into limits
+
+---
+
+kill any failed subagents, i think some of them erroreed out on a byok error
+
+---
+
+hmm i see the byok error, did any of the research subagents complete? if so, synthesize findings, if not, launch another wave and try using different subdroids, im not seeing the failures in my router console
